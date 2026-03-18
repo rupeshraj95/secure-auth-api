@@ -1,0 +1,16 @@
+
+<h2>Dashboard</h2>
+
+<form method="POST" action="/video">
+<input name="title" placeholder="Title"/>
+<input name="videoId" placeholder="YouTube Video ID"/>
+<button>Add Video</button>
+</form>
+
+<% videos.forEach(v => { %>
+  <h3><%= v.title %></h3>
+  <iframe width="400" height="250"
+    src="https://www.youtube.com/embed/<%= v.videoId %>"></iframe>
+<% }) %>
+
+<a href="/logout">Logout</a>
